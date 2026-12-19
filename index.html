@@ -7,6 +7,12 @@
 <meta name="description" content="mypersonalshopper buys from any UK shop for you and delivers to your door in Abuja, at one upfront price in naira.">
 <!-- Awin publisher site: mypersonalshopper -->
 <meta name="awin" content="mypersonalshopper">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="logo-512.png">
+<!-- The picture and words shown when the site's link is shared, e.g. on WhatsApp. -->
+<meta property="og:title" content="mypersonalshopper">
+<meta property="og:description" content="Shop any UK store, pay one upfront price in naira, delivered to your door in Abuja.">
+<meta property="og:image" content="https://omarfaizu-del.github.io/mypersonalshopper-site/logo-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap">
@@ -17,8 +23,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Frankl
 .band{padding:clamp(28px,5vw,64px) max(5vw,16px)}
 .wrap{max-width:1100px;margin:0 auto}
 .top{background:var(--ink);color:var(--bg);padding-block:14px}
-.bar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between}
-.brand{font-weight:800;font-size:22px;letter-spacing:-.01em}
+.bar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:22px;letter-spacing:-.01em}
+.brand img{width:36px;height:36px;border-radius:8px;flex:none}
 .top .tag{font-size:14px;opacity:.8}
 h1{font-size:clamp(34px,6vw,60px);line-height:1.03;font-weight:800;margin:0 0 14px;max-width:18ch;letter-spacing:-.015em}
 h2{font-size:clamp(24px,3.2vw,34px);line-height:1.1;font-weight:800;margin:0 0 6px}
@@ -49,7 +56,7 @@ ul.plain li{margin-bottom:6px}
 </head>
 <body>
 <header class="band top">
-  <div class="wrap bar"><span class="brand">mypersonalshopper</span><span class="tag">Shop the UK · Pay in naira · Delivered in Abuja</span></div>
+  <div class="wrap bar"><span class="brand"><img src="icon.svg" alt="" width="36" height="36">mypersonalshopper</span><span class="tag">Shop the UK · Pay in naira · Delivered in Abuja</span></div>
 </header>
 
 <main>
